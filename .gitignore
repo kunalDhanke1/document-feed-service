@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Python environment and generated files
+venv/
+.venv/
+*.pyc
+*.pyo
+.coverage
+htmlcov/
+
+# Local project archives
+*.zip
+
+# Editor files
+.vscode/
+.idea/
